@@ -1,0 +1,7 @@
+.jogador {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%; /* É isso aqui que recorta a foto em um círculo perfeito! */
+    position: absolute; /* Permite que o JavaScript mova o jogador pelo campo */
+    border: 3px solid white; /* Uma bordinha para dar destaque na tela */
+}
